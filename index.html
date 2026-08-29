@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Uygulamayı İndir</title>
+    <script>
+        window.onload = function() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                window.location.href = "https://apps.apple.com/tr/app/babuba/id6777938129";
+            } else if (/android/i.test(userAgent)) {
+                window.location.href = "https://play.google.com/store/apps/details?id=com.babuba.android";
+            } else {
+                window.location.href = "https://play.google.com/store/apps/details?id=com.babuba.android";
+            }
+        };
+    </script>
+</head>
+<body>
+    <p>Uygulama mağazasına yönlendiriliyorsunuz...</p>
+</body>
+</html>
